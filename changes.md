@@ -1,6 +1,6 @@
 # changes
 
-更新时间：2026-04-09
+更新时间：2026-04-11
 
 这个文件只记录公开 baseline 的变更原因。真正的版本历史也由 Git commit 保存。
 
@@ -12,3 +12,4 @@
 | 2026-03-19 | Kept `Windows App` in the baseline | It is used for remote Windows desktop access |
 | 2026-03-19 | Excluded `Keka` and `VLC` from the baseline | The user prefers `The Unarchiver` and `IINA` |
 | 2026-04-09 | Added `ffmpeg` to the baseline | System-level media processing is useful for terminal workflows and AI automation |
+| 2026-04-11 | Added `Claude app` and reaffirmed `Codex app` as core AI tools | They are now considered necessary daily tools in the baseline |

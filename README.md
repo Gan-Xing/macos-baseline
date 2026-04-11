@@ -1,6 +1,6 @@
 # macos baseline
 
-更新时间：2026-04-09
+更新时间：2026-04-11
 
 这是公开版的 macOS baseline。它记录的是我在 Mac 生态里长期保留的工具、装机原则和公开可展示的选择理由。
 
@@ -48,6 +48,7 @@
 
 ### AI 与工作流
 
+- `Claude app`
 - `Codex app`
 - `ChatGPT app`
 - `Google Workspace tools`
