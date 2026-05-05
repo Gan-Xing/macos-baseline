@@ -1,6 +1,6 @@
 # macos baseline
 
-更新时间：2026-04-11
+更新时间：2026-05-05
 
 这是公开版的 macOS baseline。它记录的是我在 Mac 生态里长期保留的工具、装机原则和公开可展示的选择理由。
 
@@ -30,6 +30,7 @@
 
 ### 办公与沟通
 
+- `LibreOffice`
 - `Microsoft Word`
 - `Microsoft Excel`
 - `Microsoft PowerPoint`
@@ -68,6 +69,7 @@
 
 ## 明确替代选择
 
+- 我保留 `LibreOffice`，用于终端批量转换文档和检查排版
 - 我用 `The Unarchiver`，不是 `Keka`
 - 我用 `IINA`，不是 `VLC`
 - 我默认用 `Chrome Dev`，不是稳定版 Chrome
